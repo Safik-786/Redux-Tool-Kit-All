@@ -1,0 +1,61 @@
+.item-count {
+  background: rgba(255, 255, 255, 0.25);
+  /* border: 1px solid rgba(49, 39, 39, 0.253); */
+  height: 17px;
+  width: 17px;
+  text-align: center;
+  line-height: 17px;
+  vertical-align: center;
+  border-radius: 50%;
+  font-size: 10px;
+  font-weight: 700;
+  position: relative;
+  left: -23px;
+  top: 2px;
+}
+
+body ::-webkit-scrollbar {
+  display: none;
+}
+
+.scrl ::-webkit-scrollbar {
+  display: none;
+}
+
+.card {
+
+  --bs-card-border-color: rgb(0 0 0 / 4%) !important;
+}
+
+.card:hover {
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
+
+@media (max-width : 768px) {
+  .item-count {
+    background: rgba(255, 255, 255, 0.25);
+    /* border: 1px solid rgba(49, 39, 39, 0.253); */
+    height: 17px;
+    width: 17px;
+    text-align: center;
+    line-height: 17px;
+    vertical-align: center;
+    border-radius: 50%;
+    font-size: 10px;
+    font-weight: 700;
+    position: relative;
+    left: 43px !important;
+    top: -37px !important;
+  }
+
+}
+
+*{
+  box-sizing: border-box;
+}
+
+
+.active{
+  background-color: red;
+  color: white !important;
+}
